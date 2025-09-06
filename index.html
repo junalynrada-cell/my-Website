@@ -1,0 +1,600 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>LYANNE REAL ESTATE - Home</title>
+  <style> 
+    
+/* home page */
+
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background-color: #1c3a36;
+  color: white;
+}
+
+/* Header */
+.main-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px 40px;
+  background-color: #1c3a36;
+}
+
+.brand {
+  display: flex;
+  align-items: center;
+}
+
+.logo {
+  width: 60px;
+  margin-right: 10px;
+}
+
+.brand-text h1 {
+  margin: 0;
+  font-size: 24px;
+  color: #ffffff;
+}
+
+.brand-text h2 {
+  margin: 0;
+  font-size: 14px;
+  color: #ffd700;
+  letter-spacing: 1.5px;
+}
+
+.nav a {
+  margin-left: 20px;
+  text-decoration: none;
+  color: #ffffff;
+  font-weight: bold;
+  transition: color 0.3s;
+}
+
+.nav a:hover {
+  color: #ffd700;
+}
+
+/* Hero Section */
+.hero {
+  padding: 100px 20px;
+  text-align: center;
+  background-color: #516d68;
+  border-radius: 0 0 40px 40px;
+}
+
+.hero-heading {
+  font-size: 32px;
+  margin-bottom: 20px;
+}
+
+.hero-subtext {
+  font-size: 18px;
+  margin-bottom: 30px;
+  color: #f1f1f1;
+}
+
+.btn-primary {
+  background-color: #ffd700;
+  color: #1c3a36;
+  padding: 12px 24px;
+  text-decoration: none;
+  border-radius: 8px;
+  font-weight: bold;
+}
+
+.btn-primary:hover {
+  background-color: #e5c100;
+}
+
+/* Footer */
+footer {
+  text-align: center;
+  padding: 20px;
+  background-color: #1c3a36;
+  font-size: 14px;
+}
+
+/* Responsive */
+@media screen and (max-width: 768px) {
+  .main-header {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .nav {
+    margin-top: 10px;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+  }
+
+  .hero {
+    padding: 60px 20px;
+  }
+}
+
+
+
+/* Company profile */
+
+.company-wrapper {
+  padding: 60px 20px;
+  background-color: #516d68;
+  border-radius: 40px 0 0 0;
+  color: white;
+}
+
+.company-section {
+  max-width: 800px;
+  margin: 0 auto;
+}
+
+.company-section h2 {
+  font-size: 28px;
+  margin-bottom: 20px;
+  color: #fff;
+}
+
+.company-section h3 {
+  font-size: 20px;
+  margin-top: 30px;
+  color: #ffd700;
+}
+
+.company-section p {
+  font-size: 16px;
+  line-height: 1.8;
+  margin-bottom: 20px;
+}
+
+.company-section ul {
+  padding-left: 20px;
+}
+
+.company-section ul li {
+  margin-bottom: 10px;
+  font-size: 16px;
+}
+
+
+.company-section button {
+  margin-top: 10px;
+  padding: 8px 16px;
+  background-color: #1c3a36;
+  color: white;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+.company-section button:hover {
+  background-color: #2a514d;
+}
+
+
+/* Team*/
+
+.team-wrapper {
+  background-color: #516d68;
+  padding: 60px 20px;
+  color: white;
+}
+
+.team-banner {
+  text-align: center;
+  margin-bottom: 40px;
+}
+
+.team-banner h2 {
+  font-size: 30px;
+  margin-bottom: 10px;
+}
+
+.team-banner p {
+  font-size: 18px;
+  color: #ffd700;
+}
+
+.team-cards {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 30px;
+  justify-content: center;
+}
+
+.team-card {
+  background-color: #1c3a36;
+  border-radius: 15px;
+  padding: 30px;
+  width: 300px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
+}
+
+.team-card h3 {
+  margin-bottom: 10px;
+  font-size: 22px;
+  color: #ffd700;
+}
+
+.team-card .tagline {
+  font-style: italic;
+  margin-bottom: 5px;
+}
+
+.team-card .stat {
+  font-weight: bold;
+  margin-bottom: 15px;
+  color: #f1c40f;
+}
+
+.team-card p {
+  font-size: 15px;
+  line-height: 1.6;
+}
+
+/* Responsive */
+@media screen and (max-width: 768px) {
+  .team-cards {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .team-card {
+    width: 90%;
+  }
+}
+
+
+/* listing */
+
+.listings-wrapper {
+  background-color: #516d68;
+  padding: 60px 20px;
+  color: white;
+}
+
+.listings-wrapper h2 {
+  text-align: center;
+  font-size: 28px;
+  margin-bottom: 40px;
+}
+
+.listing-category {
+  margin-bottom: 40px;
+  max-width: 800px;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.listing-category h3 {
+  font-size: 22px;
+  color: #ffd700;
+  margin-bottom: 15px;
+}
+
+.listing-category h4 {
+  font-size: 18px;
+  margin: 15px 0 5px;
+}
+
+.listing-category ul {
+  list-style-type: disc;
+  padding-left: 20px;
+}
+
+.listing-category ul li {
+  margin-bottom: 8px;
+  font-size: 15px;
+}
+
+.cta-center {
+  text-align: center;
+  margin-top: 30px;
+}
+
+
+/* Blog */
+
+.blog-wrapper {
+  background-color: #516d68;
+  padding: 60px 20px;
+  max-width: 900px;
+  margin: 0 auto;
+  color: white;
+}
+
+.blog-wrapper h2 {
+  text-align: center;
+  font-size: 28px;
+  margin-bottom: 30px;
+}
+
+.blog-intro {
+  font-size: 16px;
+  line-height: 1.6;
+  margin-bottom: 30px;
+}
+
+.blog-list h3 {
+  color: #ffd700;
+  margin-top: 20px;
+  font-size: 18px;
+}
+
+.blog-list p {
+  font-size: 15px;
+  line-height: 1.6;
+  margin-bottom: 20px;
+}
+
+.blog-final h3 {
+  font-size: 20px;
+  color: #ffd700;
+  margin-top: 40px;
+}
+
+.blog-final p {
+  font-size: 15px;
+  line-height: 1.6;
+  margin-bottom: 20px;
+}
+
+.btn-secondary {
+  display: inline-block;
+  background-color: transparent;
+  border: 2px solid #ffd700;
+  color: #ffd700;
+  padding: 10px 20px;
+  text-decoration: none;
+  border-radius: 6px;
+  margin-left: 10px;
+}
+
+.btn-secondary:hover {
+  background-color: #ffd700;
+  color: #1c3a36;
+}
+
+
+/* Services */
+
+.services-wrapper {
+  background-color: #516d68;
+  padding: 60px 20px;
+  color: white;
+}
+
+.services-wrapper h2 {
+  text-align: center;
+  font-size: 28px;
+  margin-bottom: 40px;
+}
+
+.service-grid {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 30px;
+}
+
+.service-card {
+  background-color: #1c3a36;
+  border-radius: 15px;
+  padding: 25px;
+  width: 300px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+  transition: transform 0.3s;
+}
+
+.service-card:hover {
+  transform: translateY(-5px);
+}
+
+.service-card h3 {
+  color: #ffd700;
+  margin-bottom: 10px;
+  font-size: 20px;
+}
+
+.service-card p {
+  font-size: 15px;
+  line-height: 1.5;
+  margin-bottom: 15px;
+}
+
+.learn-link {
+  text-decoration: none;
+  color: #f1c40f;
+  font-weight: bold;
+  font-size: 14px;
+}
+
+.learn-link:hover {
+  color: #ffffff;
+}
+
+/* Responsive */
+@media screen and (max-width: 768px) {
+  .service-card {
+    width: 100%;
+  }
+}
+
+
+
+/* Contact */
+
+.contact-wrapper {
+  background-color: #516d68;
+  padding: 60px 20px;
+  color: white;
+  text-align: center;
+}
+
+.contact-wrapper h2 {
+  font-size: 28px;
+  margin-bottom: 10px;
+}
+
+.contact-subtext {
+  font-size: 16px;
+  color: #ffd700;
+  margin-bottom: 40px;
+}
+
+.contact-details {
+  display: flex;
+  justify-content: center;
+  text-align: left;
+}
+
+.contact-info {
+  max-width: 500px;
+}
+
+.contact-info h3 {
+  color: #ffd700;
+  margin-bottom: 5px;
+}
+
+.contact-info p {
+  margin-bottom: 15px;
+  font-size: 15px;
+}
+
+@media screen and (max-width: 768px) {
+  .contact-details {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .contact-info {
+    text-align: center;
+  }
+}
+
+/* LOGIN PAGE STYLE */
+body.login-page {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  margin: 0;
+  background-color: #f0f0f0;
+  font-family: Arial, sans-serif;
+}
+
+.login-container {
+  background-color: #ffffff;
+  padding: 30px;
+  border-radius: 12px;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.1);
+  width: 100%;
+  max-width: 400px;
+  text-align: center;
+}
+
+.login-container h2 {
+  margin-bottom: 20px;
+  color: #1c3a36;
+}
+
+.login-container input[type="text"],
+.login-container input[type="password"] {
+  width: 100%;
+  padding: 12px;
+  margin: 10px 0;
+  border-radius: 6px;
+  border: 1px solid #ccc;
+}
+
+.login-container label {
+  display: flex;
+  align-items: center;
+  font-size: 14px;
+  margin: 10px 0;
+  color: #333;
+  justify-content: flex-start;
+}
+
+.login-container input[type="checkbox"] {
+  margin-right: 8px;
+}
+
+.login-container button {
+  width: 100%;
+  background-color: #1c3a36;
+  color: white;
+  padding: 12px;
+  border: none;
+  border-radius: 6px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+.login-container button:hover {
+  background-color: #2a514d;
+}
+
+.back-link {
+  display: block;
+  margin-top: 20px;
+  font-size: 14px;
+  color: #1c3a36;
+  text-decoration: none;
+}
+
+.back-link:hover {
+  text-decoration: underline;
+}
+
+
+
+
+  </style>
+</head>
+<body>
+
+  <!-- Header -->
+  <header class="main-header">
+    <div class="brand">
+      <img src="LOGO-removebg-preview.png" alt="Lyanne Logo" class="logo" />
+      <div class="brand-text">
+        <h1>LYANNE</h1>
+        <h2>REAL ESTATE</h2>
+      </div>
+    </div>
+
+    <nav class="nav">
+      <a href="homepage.html">Home</a>
+      <a href="Companyprofile.html">Company Profile</a>
+      <a href="service.html">Services</a>
+      <a href="team.html">The Team</a>
+      <a href="listing.html">Listings</a>
+      <a href="blog.html">The Blog</a>
+      <a href="contact.html">Contact Us</a>
+      <a href="Login.html">Login</a>
+
+    </nav>
+  </header>
+
+  <!-- Hero Section -->
+  <section class="hero">
+    <h1 class="hero-heading">LET'S FIND YOUR PERFECT PROPERTY TOGETHER</h1>
+    <p class="hero-subtext">We’re just a call, click, or visit away.</p>
+    <a href="contact.html" class="btn-primary">Start Your Home Journey Today</a>
+  </section>
+
+  <!-- Optional footer -->
+  <footer>
+    <p>&copy; 2025 Lyanne Real Estate. All rights reserved.</p>
+  </footer>
+
+</body>
+</html>
